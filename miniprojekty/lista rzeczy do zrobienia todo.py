@@ -2,9 +2,9 @@ def main():
     continuation = True
     while continuation:
         with open("todo.txt", "r") as file:
-            list = file.read().splitlines()
-            print("list:")
-            for i, z in enumerate(list, start=1):
+            zadania = file.read().splitlines()
+            print("zadania:")
+            for i,z in enumerate(zadania, start=2):
                 print(f"{i}.{z}")
         command = input("what you want to do if you dont know the commands click ?")
         lowcommand = command.lower()
@@ -39,8 +39,8 @@ def question():
 
 
 def remove(count):
-    with open("todo.txt", "r") as file:
-        list = file.read().splitlines()
+    with (open("todo.txt", "r") as file):
+        zadania= file.read().splitlines()
     print("""Rewrite the words that you want to remove""")
     for x in range(count):
         removed = input()
